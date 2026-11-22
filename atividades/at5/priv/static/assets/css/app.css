@@ -1,0 +1,30 @@
+/* This file is for your main application CSS */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #e8edf5, #f5f7fb);
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #9ca0ab;
+  padding: 3rem 4rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(31, 36, 51, 0.25);
+}
+
+.card h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2.5rem;
+  color: #1a1d2b;
+}
+
+.wave {
+  font-size: 3rem;
+}
