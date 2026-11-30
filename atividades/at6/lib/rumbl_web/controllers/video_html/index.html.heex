@@ -1,0 +1,22 @@
+<h1 class="text-3xl font-bold text-gray-900 mb-8">Todos os Vídeos</h1>
+
+<table class="w-full max-w-3xl text-left border-collapse">
+  <thead>
+    <tr class="border-b-2 border-gray-900 text-gray-900 font-bold">
+      <th class="py-2 pr-6">ID</th>
+      <th class="py-2 pr-6">Título</th>
+      <th class="py-2 pr-6">URL</th>
+      <th class="py-2 text-right">Ações</th>
+    </tr>
+  </thead>
+  <tbody class="divide-y divide-gray-200">
+    <tr :for={video <- @videos} class="hover:bg-gray-50">
+      <td class="py-3 pr-6 text-gray-800">{video.id}</td>
+      <td class="py-3 pr-6 text-gray-800">{video.title}</td>
+      <td class="py-3 pr-6 text-gray-800">{video.url}</td>
+      <td class="py-3 text-right">
+        <.link href={~p"/videos/#{video.id}"} class="text-blue-600 hover:underline font-medium">Ver</.link>
+      </td>
+    </tr>
+  </tbody>
+</table>
